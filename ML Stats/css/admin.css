@@ -1,0 +1,94 @@
+body {
+  background: #1a1a1a;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 20px;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+h2 {
+  color: #90ee90;
+  margin-top: 30px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+th, td {
+  border: 1px solid #333;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #2a2a2a;
+  color: #b2ff59;
+}
+
+tr:nth-child(even) {
+  background-color: #262626;
+}
+
+img {
+  border-radius: 6px;
+  max-height: 50px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.btn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 14px;
+  margin-right: 5px;
+  transition: background-color 0.3s ease;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.btn:hover {
+  background-color: #43a047;
+}
+
+/* Fade-in animation keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.top-bar {
+    position: fixed;
+    top: 10px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.logout-btn {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background-color: #c9302c;
+}
